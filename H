@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For My Valentine ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to bottom right, #ff9a9e, #fad0c4);
+      color: #fff;
+      text-align: center;
+    }
+    .container {
+      padding: 40px 20px;
+      max-width: 600px;
+      margin: auto;
+    }
+    h1 {
+      font-size: 2.5em;
+    }
+    .heart {
+      font-size: 3em;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+    .card {
+      background: rgba(255,255,255,0.15);
+      border-radius: 20px;
+      padding: 25px;
+      margin-top: 25px;
+    }
+    button {
+      background: #fff;
+      color: #ff5e78;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-size: 1em;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    button:hover {
+      background: #ffe6ea;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 0.9em;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="heart">❤️</div>
+    <h1>Happy Valentine’s Day</h1>
+    <h2>Amounii 💕</h2>
+
+    <div class="card">
+      <p>
+        From the moment you came into my life, everything became warmer,
+        brighter, and more meaningful.
+      </p>
+      <p>
+        This little website is my way of saying:
+        <strong>I choose you. Today. Tomorrow. Always💕💕💕💕</strong>
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Why I Love You 💌</h3>
+      <p>• Your smile makes my bad days disappear</p>
+      <p>• You make me feel safe and loved</p>
+      <p>• You’re my best friend and my heart</p>
+    </div>
+
+    <button onclick="alert('I love you more than words can say ❤️')">
+      Click me 😘
+    </button>
+
+    <footer>
+      Forever yours, <br>
+      <strong>[ur hadyyl💋💋]</strong>
+    </footer>
+  </div>
+
+</body>
+</html>
